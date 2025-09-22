@@ -43,7 +43,7 @@ VALIDATE $? "Enabled mysql server"
 systemctl start mysqld
 VALIDATE $? "Started mysql server"
 
-mysql -h mysql.daws81s.online -u root -pExpenseApp@1 -e 'show databases;' &>>$LOG_FILE
+mysql -h mysql.devops81s.online -u root -pExpenseApp@1 -e 'show databases;' &>>$LOG_FILE
 
 if [ $? -ne 0 ]
 then
